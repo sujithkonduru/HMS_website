@@ -1,0 +1,36 @@
+{
+  "clientId": "demo",
+  "isDemo": true,
+  "name": "HMS Demo Hospital",
+  "tagline": "Fictional sample hospital for assistant demonstrations",
+  "address": {
+    "line1": "1 Sample Avenue",
+    "line2": "Demo Health District",
+    "city": "Hyderabad",
+    "state": "Telangana",
+    "postalCode": "000000",
+    "country": "India"
+  },
+  "mapQuery": "HMS Demo Hospital, 1 Sample Avenue, Demo Health District, Hyderabad, Telangana, PIN 000000, India",
+  "contact": {
+    "phone": "+91 00000 00000",
+    "emergencyPhone": "+91 00000 00000",
+    "email": "contact@hms-demo.example",
+    "website": "https://hms-demo.example"
+  },
+  "timeZone": "Asia/Kolkata",
+  "workingHours": [
+    { "days": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"], "startTime": "08:00", "endTime": "20:00" },
+    { "days": ["Sunday"], "startTime": "09:00", "endTime": "13:00" }
+  ],
+  "emergencyServices": {
+    "available": true,
+    "hours": "24 hours, every day",
+    "note": "Fictional demo information only. For a real emergency, contact local emergency services."
+  },
+  "holidayDates": [
+    { "date": "2026-12-25", "name": "Demo hospital holiday" },
+    { "date": "2027-01-01", "name": "Demo hospital holiday" }
+  ],
+  "dataNotice": "All hospital details, phone numbers, doctors, schedules, departments and facilities in this dataset are fictional SAMPLE DATA. They are not real contact details or actual availability."
+}

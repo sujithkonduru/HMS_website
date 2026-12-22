@@ -1,0 +1,126 @@
+[
+  {
+    "clientId": "demo",
+    "doctorId": "dr-ravi-kumar",
+    "effectiveFrom": "2026-01-01",
+    "effectiveUntil": "2027-12-31",
+    "weeklySchedule": [
+      { "days": ["Tuesday", "Wednesday", "Friday"], "startTime": "09:00", "endTime": "13:00", "break": { "start": "11:00", "end": "11:30" }, "slots": ["09:00", "09:30", "10:00", "10:30", "11:30", "12:00", "12:30"] }
+    ],
+    "leaveDates": ["2026-12-30"],
+    "dateOverrides": [
+      { "date": "2026-12-23", "status": "available", "bookedSlots": ["09:00"], "unavailableSlots": ["10:00"] },
+      { "date": "2026-12-24", "status": "available", "startTime": "16:00", "endTime": "19:00", "slots": ["16:00", "16:30", "17:00", "17:30", "18:00"], "bookedSlots": ["16:00"] }
+    ]
+  },
+  {
+    "clientId": "demo",
+    "doctorId": "dr-ananya-rao",
+    "effectiveFrom": "2026-01-01",
+    "effectiveUntil": "2027-12-31",
+    "weeklySchedule": [
+      { "days": ["Monday", "Wednesday", "Saturday"], "startTime": "16:00", "endTime": "19:00", "slots": ["16:00", "16:30", "17:00", "17:30", "18:00", "18:30"] }
+    ],
+    "leaveDates": ["2026-12-26"],
+    "dateOverrides": [{ "date": "2026-12-23", "status": "available", "bookedSlots": ["17:00", "17:30"] }]
+  },
+  {
+    "clientId": "demo",
+    "doctorId": "dr-nisha-reddy",
+    "effectiveFrom": "2026-01-01",
+    "effectiveUntil": "2027-12-31",
+    "weeklySchedule": [
+      { "days": ["Tuesday", "Thursday", "Saturday"], "startTime": "09:00", "endTime": "13:00", "break": { "start": "11:00", "end": "11:30" }, "slots": ["09:00", "09:30", "10:00", "10:30", "11:30", "12:00", "12:30"] }
+    ],
+    "leaveDates": ["2027-01-07"],
+    "dateOverrides": [{ "date": "2026-12-24", "status": "available", "bookedSlots": ["09:00", "10:00", "10:30"] }]
+  },
+  {
+    "clientId": "demo",
+    "doctorId": "dr-arjun-sharma",
+    "effectiveFrom": "2026-01-01",
+    "effectiveUntil": "2027-12-31",
+    "weeklySchedule": [
+      { "days": ["Monday", "Wednesday", "Friday"], "startTime": "14:00", "endTime": "18:00", "slots": ["14:00", "14:30", "15:00", "15:30", "16:00", "16:30", "17:00", "17:30"] }
+    ],
+    "leaveDates": ["2027-02-03"],
+    "dateOverrides": [{ "date": "2026-12-23", "status": "available", "bookedSlots": ["14:00", "14:30"] }]
+  },
+  {
+    "clientId": "demo",
+    "doctorId": "dr-meera-iyer",
+    "effectiveFrom": "2026-01-01",
+    "effectiveUntil": "2027-12-31",
+    "weeklySchedule": [
+      { "days": ["Monday", "Tuesday", "Thursday", "Saturday"], "startTime": "10:00", "endTime": "14:00", "break": { "start": "12:00", "end": "12:30" }, "slots": ["10:00", "10:30", "11:00", "11:30", "12:30", "13:00", "13:30"] }
+    ],
+    "leaveDates": ["2026-12-23", "2027-01-12"],
+    "dateOverrides": []
+  },
+  {
+    "clientId": "demo",
+    "doctorId": "dr-kiran-patel",
+    "effectiveFrom": "2026-01-01",
+    "effectiveUntil": "2027-12-31",
+    "weeklySchedule": [
+      { "days": ["Monday", "Tuesday", "Wednesday", "Friday", "Saturday"], "startTime": "10:00", "endTime": "13:00", "slots": ["10:00", "10:30", "11:00", "11:30", "12:00", "12:30"] }
+    ],
+    "leaveDates": ["2027-03-10"],
+    "dateOverrides": [{ "date": "2026-12-23", "status": "available", "bookedSlots": ["10:00", "11:00"] }]
+  },
+  {
+    "clientId": "demo",
+    "doctorId": "dr-sahana-reddy",
+    "effectiveFrom": "2026-01-01",
+    "effectiveUntil": "2027-12-31",
+    "weeklySchedule": [
+      { "days": ["Monday", "Thursday", "Friday"], "startTime": "16:00", "endTime": "19:00", "slots": ["16:00", "16:30", "17:00", "17:30", "18:00", "18:30"] }
+    ],
+    "leaveDates": ["2027-04-08"],
+    "dateOverrides": [{ "date": "2026-12-24", "status": "available", "bookedSlots": ["17:00"] }]
+  },
+  {
+    "clientId": "demo",
+    "doctorId": "dr-vivek-nair",
+    "effectiveFrom": "2026-01-01",
+    "effectiveUntil": "2027-12-31",
+    "weeklySchedule": [
+      { "days": ["Tuesday", "Thursday", "Saturday"], "startTime": "09:00", "endTime": "12:00", "slots": ["09:00", "09:30", "10:00", "10:30", "11:00", "11:30"] }
+    ],
+    "leaveDates": ["2027-05-06"],
+    "dateOverrides": []
+  },
+  {
+    "clientId": "demo",
+    "doctorId": "dr-farah-khan",
+    "effectiveFrom": "2026-01-01",
+    "effectiveUntil": "2027-12-31",
+    "weeklySchedule": [
+      { "days": ["Monday", "Wednesday", "Friday"], "startTime": "14:00", "endTime": "18:00", "slots": ["14:00", "14:30", "15:00", "15:30", "16:00", "16:30", "17:00", "17:30"] }
+    ],
+    "leaveDates": ["2027-06-11"],
+    "dateOverrides": []
+  },
+  {
+    "clientId": "demo",
+    "doctorId": "dr-rahul-menon",
+    "effectiveFrom": "2026-01-01",
+    "effectiveUntil": "2027-12-31",
+    "weeklySchedule": [
+      { "days": ["Tuesday", "Thursday", "Saturday"], "startTime": "10:00", "endTime": "14:00", "break": { "start": "12:00", "end": "12:30" }, "slots": ["10:00", "10:30", "11:00", "11:30", "12:30", "13:00", "13:30"] }
+    ],
+    "leaveDates": ["2027-07-15"],
+    "dateOverrides": []
+  },
+  {
+    "clientId": "demo",
+    "doctorId": "dr-isha-verma",
+    "effectiveFrom": "2026-01-01",
+    "effectiveUntil": "2027-12-31",
+    "weeklySchedule": [
+      { "days": ["Wednesday", "Friday", "Sunday"], "startTime": "09:00", "endTime": "12:00", "slots": ["09:00", "09:30", "10:00", "10:30", "11:00", "11:30"] }
+    ],
+    "leaveDates": ["2027-08-20"],
+    "dateOverrides": []
+  }
+]

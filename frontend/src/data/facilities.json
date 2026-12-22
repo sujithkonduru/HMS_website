@@ -1,0 +1,10 @@
+[
+  { "clientId": "demo", "id": "emergency", "name": "Emergency Department", "available": true, "hours": "24 hours, every day", "location": "Block A, Ground Floor" },
+  { "clientId": "demo", "id": "pharmacy", "name": "Pharmacy", "available": true, "hours": "24 hours, every day (sample hours)", "location": "Block A, Ground Floor" },
+  { "clientId": "demo", "id": "laboratory", "name": "Laboratory", "available": true, "hours": "Monday-Saturday, 07:00-19:00 (sample hours)", "location": "Block B, Ground Floor" },
+  { "clientId": "demo", "id": "radiology", "name": "Imaging and Radiology", "available": true, "hours": "Monday-Saturday, 08:00-18:00 (sample hours)", "location": "Block B, Ground Floor" },
+  { "clientId": "demo", "id": "billing", "name": "Billing Desk", "available": true, "hours": "Monday-Saturday, 08:00-20:00 (sample hours)", "location": "Block A, Ground Floor" },
+  { "clientId": "demo", "id": "insurance", "name": "Insurance Help Desk", "available": true, "hours": "Monday-Friday, 09:00-17:00 (sample hours)", "location": "Block A, Ground Floor" },
+  { "clientId": "demo", "id": "admissions", "name": "Admissions Desk", "available": true, "hours": "24 hours, every day (sample hours)", "location": "Block A, Ground Floor" },
+  { "clientId": "demo", "id": "inpatient-wards", "name": "Inpatient Wards", "available": true, "hours": "24 hours, every day (sample information)", "location": "Blocks C and D" }
+]

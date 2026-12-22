@@ -1,0 +1,16 @@
+{
+  "clientId": "demo",
+  "dataSource": "SAMPLE DATA",
+  "departments": [
+    { "id": "general-medicine", "name": "General Medicine", "doctors": 5, "visits": 780, "todayVisits": 3, "appointments": 56, "completed": 40, "pending": 11, "cancelled": 3, "missed": 2, "previousPeriodVisits": 735 },
+    { "id": "cardiology", "name": "Cardiology", "doctors": 3, "visits": 520, "todayVisits": 2, "appointments": 43, "completed": 32, "pending": 7, "cancelled": 3, "missed": 1, "previousPeriodVisits": 492 },
+    { "id": "neurology", "name": "Neurology", "doctors": 3, "visits": 365, "todayVisits": 0, "appointments": 32, "completed": 22, "pending": 7, "cancelled": 2, "missed": 1, "previousPeriodVisits": 348 },
+    { "id": "orthopedics", "name": "Orthopedics", "doctors": 3, "visits": 490, "todayVisits": 2, "appointments": 39, "completed": 29, "pending": 7, "cancelled": 2, "missed": 1, "previousPeriodVisits": 460 },
+    { "id": "dermatology", "name": "Dermatology", "doctors": 3, "visits": 410, "todayVisits": 1, "appointments": 35, "completed": 26, "pending": 6, "cancelled": 2, "missed": 1, "previousPeriodVisits": 386 },
+    { "id": "pediatrics", "name": "Pediatrics", "doctors": 3, "visits": 450, "todayVisits": 2, "appointments": 36, "completed": 27, "pending": 6, "cancelled": 2, "missed": 1, "previousPeriodVisits": 423 },
+    { "id": "obstetrics-gynecology", "name": "Gynecology", "doctors": 2, "visits": 390, "todayVisits": 1, "appointments": 29, "completed": 21, "pending": 5, "cancelled": 2, "missed": 1, "previousPeriodVisits": 368 },
+    { "id": "ent", "name": "ENT", "doctors": 2, "visits": 320, "todayVisits": 1, "appointments": 24, "completed": 17, "pending": 4, "cancelled": 2, "missed": 1, "previousPeriodVisits": 301 },
+    { "id": "ophthalmology", "name": "Ophthalmology", "doctors": 2, "visits": 300, "todayVisits": 1, "appointments": 19, "completed": 13, "pending": 3, "cancelled": 2, "missed": 1, "previousPeriodVisits": 285 },
+    { "id": "dentistry", "name": "Dentistry", "doctors": 2, "visits": 251, "todayVisits": 1, "appointments": 15, "completed": 9, "pending": 5, "cancelled": 1, "missed": 0, "previousPeriodVisits": 236 }
+  ]
+}

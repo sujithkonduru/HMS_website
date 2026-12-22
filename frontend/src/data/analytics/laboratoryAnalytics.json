@@ -1,0 +1,16 @@
+{
+  "clientId": "demo",
+  "dataSource": "SAMPLE DATA",
+  "asOfDate": "2026-12-22",
+  "totalTests": 1250,
+  "todayTests": 42,
+  "completedTests": 1178,
+  "pendingTests": 72,
+  "testCategories": [
+    { "name": "Hematology", "count": 410 },
+    { "name": "Biochemistry", "count": 365 },
+    { "name": "Microbiology", "count": 205 },
+    { "name": "Imaging", "count": 170 },
+    { "name": "Other", "count": 100 }
+  ]
+}

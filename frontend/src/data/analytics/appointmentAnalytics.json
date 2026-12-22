@@ -1,0 +1,1648 @@
+{
+  "clientId": "demo",
+  "dataSource": "SAMPLE DATA",
+  "asOfDate": "2026-12-22",
+  "appointments": [
+    {
+      "date": "2026-04-28",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-04",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-11",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-17",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-23",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-30",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-12-06",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-21",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-27",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-05",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-12",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-18",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-25",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-31",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-07",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-13",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-12-20",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-04",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-13",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-19",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-26",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-02",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-08",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-14",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-21",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-27",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-12",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-18",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-27",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-03",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-09",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-16",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-22",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-28",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-04",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-12-11",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-26",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-04",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-10",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-17",
+      "departmentId": "general-medicine",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-23",
+      "departmentId": "general-medicine",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-07-30",
+      "departmentId": "general-medicine",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-09-05",
+      "departmentId": "general-medicine",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-09-03",
+      "departmentId": "general-medicine",
+      "status": "missed"
+    },
+    {
+      "date": "2026-10-10",
+      "departmentId": "general-medicine",
+      "status": "missed"
+    },
+    {
+      "date": "2026-12-23",
+      "departmentId": "general-medicine",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-24",
+      "departmentId": "general-medicine",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-25",
+      "departmentId": "general-medicine",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-26",
+      "departmentId": "general-medicine",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-27",
+      "departmentId": "general-medicine",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-28",
+      "departmentId": "general-medicine",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-29",
+      "departmentId": "general-medicine",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-30",
+      "departmentId": "general-medicine",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-31",
+      "departmentId": "general-medicine",
+      "status": "pending"
+    },
+    {
+      "date": "2027-01-01",
+      "departmentId": "general-medicine",
+      "status": "pending"
+    },
+    {
+      "date": "2027-01-02",
+      "departmentId": "general-medicine",
+      "status": "pending"
+    },
+    {
+      "date": "2026-03-12",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-18",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-25",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-01",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-07",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-13",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-20",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-26",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-11",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-17",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-26",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-02",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-08",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-15",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-21",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-27",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-03",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-12-10",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-25",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-03",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-09",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-16",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-22",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-29",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-04",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-11",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-17",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-02",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-08",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-17",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-23",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-30",
+      "departmentId": "cardiology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-06",
+      "departmentId": "cardiology",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-08-12",
+      "departmentId": "cardiology",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-09-18",
+      "departmentId": "cardiology",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-09-16",
+      "departmentId": "cardiology",
+      "status": "missed"
+    },
+    {
+      "date": "2026-12-25",
+      "departmentId": "cardiology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-26",
+      "departmentId": "cardiology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-27",
+      "departmentId": "cardiology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-28",
+      "departmentId": "cardiology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-04-11",
+      "departmentId": "cardiology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-05-18",
+      "departmentId": "cardiology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-06-24",
+      "departmentId": "cardiology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-09-12",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-19",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-25",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-10",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-16",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-25",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-01",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-07",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-14",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-20",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-26",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-02",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-12-09",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-24",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-02",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-08",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-15",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-21",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-28",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-03",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-10",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-16",
+      "departmentId": "neurology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-01",
+      "departmentId": "neurology",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-02-07",
+      "departmentId": "neurology",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-02-05",
+      "departmentId": "neurology",
+      "status": "missed"
+    },
+    {
+      "date": "2026-03-27",
+      "departmentId": "neurology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-05-03",
+      "departmentId": "neurology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-06-09",
+      "departmentId": "neurology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-07-16",
+      "departmentId": "neurology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-08-22",
+      "departmentId": "neurology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-09-28",
+      "departmentId": "neurology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-11-04",
+      "departmentId": "neurology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-02-01",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-10",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-16",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-23",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-29",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-05",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-11",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-18",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-24",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-09",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-15",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-24",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-30",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-06",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-13",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-19",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-25",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-01",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-12-08",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-23",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-01",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-07",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-14",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-20",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-27",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-02",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-09",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-15",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-12-22",
+      "departmentId": "orthopedics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-06",
+      "departmentId": "orthopedics",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-03-15",
+      "departmentId": "orthopedics",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-03-13",
+      "departmentId": "orthopedics",
+      "status": "missed"
+    },
+    {
+      "date": "2026-05-02",
+      "departmentId": "orthopedics",
+      "status": "pending"
+    },
+    {
+      "date": "2026-06-08",
+      "departmentId": "orthopedics",
+      "status": "pending"
+    },
+    {
+      "date": "2026-07-15",
+      "departmentId": "orthopedics",
+      "status": "pending"
+    },
+    {
+      "date": "2026-08-21",
+      "departmentId": "orthopedics",
+      "status": "pending"
+    },
+    {
+      "date": "2026-09-27",
+      "departmentId": "orthopedics",
+      "status": "pending"
+    },
+    {
+      "date": "2026-11-03",
+      "departmentId": "orthopedics",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-10",
+      "departmentId": "orthopedics",
+      "status": "pending"
+    },
+    {
+      "date": "2026-03-09",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-15",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-22",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-28",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-04",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-10",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-17",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-23",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-08",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-14",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-23",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-29",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-05",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-12",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-18",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-24",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-31",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-12-07",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-22",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-28",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-06",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-13",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-19",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-26",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-01",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-08",
+      "departmentId": "dermatology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-14",
+      "departmentId": "dermatology",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-12-21",
+      "departmentId": "dermatology",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-12-19",
+      "departmentId": "dermatology",
+      "status": "missed"
+    },
+    {
+      "date": "2026-02-16",
+      "departmentId": "dermatology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-03-25",
+      "departmentId": "dermatology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-05-01",
+      "departmentId": "dermatology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-06-07",
+      "departmentId": "dermatology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-07-14",
+      "departmentId": "dermatology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-08-20",
+      "departmentId": "dermatology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-11-08",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-12-15",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-30",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-08",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-14",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-21",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-27",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-03",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-09",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-16",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-22",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-07",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-13",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-22",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-28",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-04",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-11",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-17",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-23",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-30",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-12-06",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-21",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-27",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-05",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-12",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-18",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-25",
+      "departmentId": "pediatrics",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-31",
+      "departmentId": "pediatrics",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-10-07",
+      "departmentId": "pediatrics",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-10-05",
+      "departmentId": "pediatrics",
+      "status": "missed"
+    },
+    {
+      "date": "2026-11-24",
+      "departmentId": "pediatrics",
+      "status": "pending"
+    },
+    {
+      "date": "2026-01-09",
+      "departmentId": "pediatrics",
+      "status": "pending"
+    },
+    {
+      "date": "2026-02-15",
+      "departmentId": "pediatrics",
+      "status": "pending"
+    },
+    {
+      "date": "2026-03-24",
+      "departmentId": "pediatrics",
+      "status": "pending"
+    },
+    {
+      "date": "2026-04-30",
+      "departmentId": "pediatrics",
+      "status": "pending"
+    },
+    {
+      "date": "2026-06-06",
+      "departmentId": "pediatrics",
+      "status": "pending"
+    },
+    {
+      "date": "2026-08-25",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-01",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-07",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-12-14",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-29",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-07",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-13",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-20",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-26",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-02",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-08",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-15",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-21",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-06",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-12",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-21",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-27",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-03",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-10",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-16",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-22",
+      "departmentId": "obstetrics-gynecology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-29",
+      "departmentId": "obstetrics-gynecology",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-12-05",
+      "departmentId": "obstetrics-gynecology",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-12-03",
+      "departmentId": "obstetrics-gynecology",
+      "status": "missed"
+    },
+    {
+      "date": "2026-01-31",
+      "departmentId": "obstetrics-gynecology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-03-09",
+      "departmentId": "obstetrics-gynecology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-04-15",
+      "departmentId": "obstetrics-gynecology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-05-22",
+      "departmentId": "obstetrics-gynecology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-06-28",
+      "departmentId": "obstetrics-gynecology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-09-16",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-23",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-29",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-14",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-20",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-29",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-05",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-11",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-18",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-24",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-30",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-06",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-12-13",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-28",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-06",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-12",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-19",
+      "departmentId": "ent",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-25",
+      "departmentId": "ent",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-08-01",
+      "departmentId": "ent",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-07-30",
+      "departmentId": "ent",
+      "status": "missed"
+    },
+    {
+      "date": "2026-09-18",
+      "departmentId": "ent",
+      "status": "pending"
+    },
+    {
+      "date": "2026-10-25",
+      "departmentId": "ent",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-01",
+      "departmentId": "ent",
+      "status": "pending"
+    },
+    {
+      "date": "2026-01-16",
+      "departmentId": "ent",
+      "status": "pending"
+    },
+    {
+      "date": "2026-04-06",
+      "departmentId": "ophthalmology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-13",
+      "departmentId": "ophthalmology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-19",
+      "departmentId": "ophthalmology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-26",
+      "departmentId": "ophthalmology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-01",
+      "departmentId": "ophthalmology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-08",
+      "departmentId": "ophthalmology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-14",
+      "departmentId": "ophthalmology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-12-21",
+      "departmentId": "ophthalmology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-05",
+      "departmentId": "ophthalmology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-14",
+      "departmentId": "ophthalmology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-04-20",
+      "departmentId": "ophthalmology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-27",
+      "departmentId": "ophthalmology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-07-03",
+      "departmentId": "ophthalmology",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-09",
+      "departmentId": "ophthalmology",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-09-15",
+      "departmentId": "ophthalmology",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-09-13",
+      "departmentId": "ophthalmology",
+      "status": "missed"
+    },
+    {
+      "date": "2026-11-02",
+      "departmentId": "ophthalmology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-12-09",
+      "departmentId": "ophthalmology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-01-24",
+      "departmentId": "ophthalmology",
+      "status": "pending"
+    },
+    {
+      "date": "2026-04-14",
+      "departmentId": "dentistry",
+      "status": "completed"
+    },
+    {
+      "date": "2026-05-21",
+      "departmentId": "dentistry",
+      "status": "completed"
+    },
+    {
+      "date": "2026-06-27",
+      "departmentId": "dentistry",
+      "status": "completed"
+    },
+    {
+      "date": "2026-08-03",
+      "departmentId": "dentistry",
+      "status": "completed"
+    },
+    {
+      "date": "2026-09-09",
+      "departmentId": "dentistry",
+      "status": "completed"
+    },
+    {
+      "date": "2026-10-16",
+      "departmentId": "dentistry",
+      "status": "completed"
+    },
+    {
+      "date": "2026-11-22",
+      "departmentId": "dentistry",
+      "status": "completed"
+    },
+    {
+      "date": "2026-01-07",
+      "departmentId": "dentistry",
+      "status": "completed"
+    },
+    {
+      "date": "2026-02-13",
+      "departmentId": "dentistry",
+      "status": "completed"
+    },
+    {
+      "date": "2026-03-22",
+      "departmentId": "dentistry",
+      "status": "cancelled"
+    },
+    {
+      "date": "2026-04-02",
+      "departmentId": "dentistry",
+      "status": "pending"
+    },
+    {
+      "date": "2026-05-09",
+      "departmentId": "dentistry",
+      "status": "pending"
+    },
+    {
+      "date": "2026-06-15",
+      "departmentId": "dentistry",
+      "status": "pending"
+    },
+    {
+      "date": "2026-07-22",
+      "departmentId": "dentistry",
+      "status": "pending"
+    },
+    {
+      "date": "2026-08-28",
+      "departmentId": "dentistry",
+      "status": "pending"
+    }
+  ],
+  "dataNotice": "Fictional appointment counts only; no patient identities or appointment details are included."
+}

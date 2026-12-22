@@ -21,6 +21,7 @@ import {
 import PhaserBackground from "./components/PhaserBackground";
 
 import FeaturesSection from "./components/FeaturesSection";
+import ThemeCustomizer from "./components/ThemeCustomizer";
 const features = [
   {
     number: "01",
@@ -1076,6 +1077,8 @@ export default function Home() {
           <a className="nav-cta" href="#demo">
             Request a demo <ArrowUpRight size={15} />
           </a>
+
+          <ThemeCustomizer />
 
           <button className="mobile-menu" aria-label="Menu">
             <Menu size={23} />

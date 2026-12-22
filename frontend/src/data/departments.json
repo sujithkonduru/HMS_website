@@ -1,0 +1,12 @@
+[
+  { "clientId": "demo", "id": "general-medicine", "name": "General Medicine", "description": "Sample general physician consultations.", "location": "Block A, Floor 1" },
+  { "clientId": "demo", "id": "cardiology", "name": "Cardiology", "description": "Sample heart-health consultation department.", "location": "Block A, Floor 2" },
+  { "clientId": "demo", "id": "dermatology", "name": "Dermatology", "description": "Sample skin and hair consultation department.", "location": "Block B, Floor 1" },
+  { "clientId": "demo", "id": "orthopedics", "name": "Orthopedics", "description": "Sample bone and joint consultation department.", "location": "Block B, Floor 2" },
+  { "clientId": "demo", "id": "pediatrics", "name": "Pediatrics", "description": "Sample child-health consultation department.", "location": "Block A, Floor 3" },
+  { "clientId": "demo", "id": "obstetrics-gynecology", "name": "Obstetrics and Gynecology", "description": "Sample women's health consultation department.", "location": "Block C, Floor 1" },
+  { "clientId": "demo", "id": "ophthalmology", "name": "Ophthalmology", "description": "Sample eye-care consultation department.", "location": "Block C, Floor 2" },
+  { "clientId": "demo", "id": "ent", "name": "Ear, Nose and Throat (ENT)", "description": "Sample ear, nose and throat consultation department.", "location": "Block B, Floor 3" },
+  { "clientId": "demo", "id": "neurology", "name": "Neurology", "description": "Sample nervous-system consultation department.", "location": "Block A, Floor 4" },
+  { "clientId": "demo", "id": "dentistry", "name": "Dentistry", "description": "Sample dental consultation department.", "location": "Block C, Floor 3" }
+]

@@ -6,6 +6,7 @@ const {redis,connectRedis}=require("./DB/redis")
 const reception=require("./routes/reception/reception")
 const doctor=require("./routes/doctor/doctor")
 const inventory=require("./routes/inventory/inventory")
+const aiAssistant=require("./routes/aiAssistant")
 // const {minioClient,connectMinio} = require("./minio")
 
 try{
@@ -33,6 +34,7 @@ app.use("/api/users",user)
 app.use("/api/reception",reception)
 app.use("/api/doctor",doctor)
 app.use("/api/inventory",inventory)
+app.use("/api/ai",aiAssistant)
 app.listen(port,"0.0.0.0",()=>{
     console.log("server is running on ",port)
 })

@@ -1,0 +1,34 @@
+{
+  "clientId": "demo",
+  "dataSource": "SAMPLE DATA",
+  "availabilityTotals": {
+    "available": 22,
+    "unavailable": 4,
+    "onLeave": 2
+  },
+  "specializationTotals": [
+    { "name": "General Medicine", "count": 5 },
+    { "name": "Cardiology", "count": 3 },
+    { "name": "Neurology", "count": 3 },
+    { "name": "Orthopedics", "count": 3 },
+    { "name": "Dermatology", "count": 3 },
+    { "name": "Pediatrics", "count": 3 },
+    { "name": "Gynecology", "count": 2 },
+    { "name": "ENT", "count": 2 },
+    { "name": "Ophthalmology", "count": 2 },
+    { "name": "Dentistry", "count": 2 }
+  ],
+  "doctors": [
+    { "id": "dr-ravi-kumar", "name": "Dr. Ravi Kumar", "departmentId": "general-medicine", "department": "General Medicine", "specialization": "General Physician", "availability": "available", "consultations": 410, "appointments": 30 },
+    { "id": "dr-ananya-rao", "name": "Dr. Ananya Rao", "departmentId": "general-medicine", "department": "General Medicine", "specialization": "General Physician", "availability": "available", "consultations": 370, "appointments": 26 },
+    { "id": "dr-nisha-reddy", "name": "Dr. Nisha Reddy", "departmentId": "cardiology", "department": "Cardiology", "specialization": "Cardiologist", "availability": "available", "consultations": 520, "appointments": 43 },
+    { "id": "dr-arjun-sharma", "name": "Dr. Arjun Sharma", "departmentId": "dermatology", "department": "Dermatology", "specialization": "Dermatologist", "availability": "unavailable", "consultations": 410, "appointments": 35 },
+    { "id": "dr-meera-iyer", "name": "Dr. Meera Iyer", "departmentId": "orthopedics", "department": "Orthopedics", "specialization": "Orthopedic", "availability": "available", "consultations": 490, "appointments": 39 },
+    { "id": "dr-kiran-patel", "name": "Dr. Kiran Patel", "departmentId": "pediatrics", "department": "Pediatrics", "specialization": "Pediatrician", "availability": "available", "consultations": 450, "appointments": 36 },
+    { "id": "dr-sahana-reddy", "name": "Dr. Sahana Reddy", "departmentId": "obstetrics-gynecology", "department": "Gynecology", "specialization": "Gynecologist", "availability": "on-leave", "consultations": 390, "appointments": 29 },
+    { "id": "dr-vivek-nair", "name": "Dr. Vivek Nair", "departmentId": "ophthalmology", "department": "Ophthalmology", "specialization": "Ophthalmologist", "availability": "available", "consultations": 300, "appointments": 19 },
+    { "id": "dr-farah-khan", "name": "Dr. Farah Khan", "departmentId": "ent", "department": "ENT", "specialization": "ENT Specialist", "availability": "available", "consultations": 320, "appointments": 24 },
+    { "id": "dr-rahul-menon", "name": "Dr. Rahul Menon", "departmentId": "neurology", "department": "Neurology", "specialization": "Neurologist", "availability": "unavailable", "consultations": 365, "appointments": 32 },
+    { "id": "dr-isha-verma", "name": "Dr. Isha Verma", "departmentId": "dentistry", "department": "Dentistry", "specialization": "Dentist", "availability": "available", "consultations": 251, "appointments": 15 }
+  ]
+}

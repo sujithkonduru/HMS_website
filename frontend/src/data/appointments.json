@@ -1,0 +1,11 @@
+{
+  "clientId": "demo",
+  "isDemo": true,
+  "bookingGuidance": [
+    "Choose a department and doctor, then check the date-specific availability shown by the sample schedule.",
+    "The assistant can show sample open and booked slots but cannot reserve or book an appointment.",
+    "Contact the hospital directly to confirm real schedules and complete a booking."
+  ],
+  "sampleBookings": [],
+  "note": "No patient appointments or booking records are included. A slot shown by the demo is not a confirmed booking."
+}

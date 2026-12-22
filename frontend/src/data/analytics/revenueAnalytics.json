@@ -1,0 +1,27 @@
+{
+  "clientId": "demo",
+  "dataSource": "SAMPLE DATA",
+  "currency": "INR",
+  "asOfDate": "2026-12-22",
+  "billingRecords": [
+    { "date": "2026-01-15", "departmentId": "general-medicine", "department": "General Medicine", "amount": 82000, "status": "paid", "paymentMethod": "Insurance" },
+    { "date": "2026-02-15", "departmentId": "cardiology", "department": "Cardiology", "amount": 85000, "status": "paid", "paymentMethod": "UPI" },
+    { "date": "2026-03-15", "departmentId": "neurology", "department": "Neurology", "amount": 91000, "status": "paid", "paymentMethod": "Card" },
+    { "date": "2026-04-15", "departmentId": "orthopedics", "department": "Orthopedics", "amount": 94000, "status": "paid", "paymentMethod": "Insurance" },
+    { "date": "2026-05-15", "departmentId": "dermatology", "department": "Dermatology", "amount": 98000, "status": "paid", "paymentMethod": "UPI" },
+    { "date": "2026-06-15", "departmentId": "pediatrics", "department": "Pediatrics", "amount": 103000, "status": "paid", "paymentMethod": "Cash" },
+    { "date": "2026-07-15", "departmentId": "obstetrics-gynecology", "department": "Gynecology", "amount": 108000, "status": "paid", "paymentMethod": "Insurance" },
+    { "date": "2026-08-15", "departmentId": "ent", "department": "ENT", "amount": 111000, "status": "paid", "paymentMethod": "UPI" },
+    { "date": "2026-09-15", "departmentId": "ophthalmology", "department": "Ophthalmology", "amount": 115000, "status": "paid", "paymentMethod": "Card" },
+    { "date": "2026-10-15", "departmentId": "dentistry", "department": "Dentistry", "amount": 118000, "status": "paid", "paymentMethod": "Cash" },
+    { "date": "2026-11-15", "departmentId": "general-medicine", "department": "General Medicine", "amount": 110000, "status": "paid", "paymentMethod": "Insurance" },
+    { "date": "2026-12-15", "departmentId": "cardiology", "department": "Cardiology", "amount": 76500, "status": "paid", "paymentMethod": "UPI" },
+    { "date": "2026-12-22", "departmentId": "cardiology", "department": "Cardiology", "amount": 38500, "status": "paid", "paymentMethod": "Card" },
+    { "date": "2026-12-18", "departmentId": "general-medicine", "department": "General Medicine", "amount": 18000, "status": "unpaid", "paymentMethod": null },
+    { "date": "2026-12-19", "departmentId": "cardiology", "department": "Cardiology", "amount": 22000, "status": "unpaid", "paymentMethod": null },
+    { "date": "2026-12-20", "departmentId": "orthopedics", "department": "Orthopedics", "amount": 17500, "status": "unpaid", "paymentMethod": null },
+    { "date": "2026-12-21", "departmentId": "pediatrics", "department": "Pediatrics", "amount": 20500, "status": "unpaid", "paymentMethod": null },
+    { "date": "2026-12-22", "departmentId": "dermatology", "department": "Dermatology", "amount": 18000, "status": "unpaid", "paymentMethod": null }
+  ],
+  "dataNotice": "Revenue is calculated only from these fictional sample billing records."
+}

@@ -1,0 +1,25 @@
+{
+  "clientId": "demo",
+  "dataSource": "SAMPLE DATA",
+  "asOfDate": "2026-12-22",
+  "registeredPatients": 1284,
+  "previousPeriodRegisteredPatients": 1200,
+  "previousPeriod": {
+    "totalPatients": 1200,
+    "totalDoctors": 26,
+    "patientVisits": 3990,
+    "departments": 10,
+    "appointments": 310,
+    "completedAppointments": 222,
+    "pendingAppointments": 64,
+    "cancelledAppointments": 19,
+    "nurses": 70,
+    "staff": 133,
+    "availableDoctors": 20
+  },
+  "workforce": {
+    "nurses": 74,
+    "otherStaff": 38
+  },
+  "dataNotice": "Fictional aggregate figures for interface demonstration only. No real patient records are included."
+}

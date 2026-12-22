@@ -1,0 +1,8 @@
+{
+  "clientId": "demo",
+  "dataSource": "SAMPLE DATA",
+  "asOfDate": "2026-12-22",
+  "totalBeds": 220,
+  "occupiedBeds": 167,
+  "availableBeds": 53
+}

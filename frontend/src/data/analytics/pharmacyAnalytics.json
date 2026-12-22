@@ -1,0 +1,16 @@
+{
+  "clientId": "demo",
+  "dataSource": "SAMPLE DATA",
+  "asOfDate": "2026-12-22",
+  "salesRecords": [
+    { "date": "2026-12-01", "amount": 43800 },
+    { "date": "2026-12-08", "amount": 51200 },
+    { "date": "2026-12-15", "amount": 47600 },
+    { "date": "2026-12-22", "amount": 38900 }
+  ],
+  "inventory": {
+    "stockKeepingUnits": 186,
+    "lowStockItems": 22,
+    "adequateStockItems": 164
+  }
+}
