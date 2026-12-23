@@ -1,5 +1,5 @@
 
-import React from "react";
+import React, { useState } from "react";
 import {
   ArrowRight,
   ArrowUpRight,
@@ -15,6 +15,7 @@ import {
   Wallet,
   Users,
   Menu,
+  X,
   CheckCircle2,
   Play,
 } from "lucide-react";
@@ -203,6 +204,8 @@ function SectionLabel({ children }) {
 }
 
 export default function Home() {
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
   return (
     <main className="hms-home" id="home">
       <style>{`
@@ -238,6 +241,7 @@ export default function Home() {
         }
 
         .hms-nav {
+          position: relative;
           display: flex;
           align-items: center;
           justify-content: space-between;
@@ -313,9 +317,72 @@ export default function Home() {
 
         .mobile-menu {
           display: none;
+          padding: 8px;
           border: 0;
           background: none;
           color: var(--navy);
+          border-radius: 8px;
+          cursor: pointer;
+        }
+
+        .mobile-menu:focus-visible {
+          outline: 3px solid var(--hms-primary-swatch, #168b91);
+          outline-offset: 2px;
+        }
+
+        .mobile-nav-panel {
+          position: absolute;
+          z-index: 20;
+          top: calc(100% + 8px);
+          right: 0;
+          left: 0;
+          display: grid;
+          gap: 4px;
+          padding: 8px;
+          border: 1px solid var(--hms-border, #dce5e8);
+          border-radius: var(--hms-radius, 12px);
+          color: var(--hms-text, #183247);
+          background: var(--hms-surface, #fff);
+          box-shadow: 0 14px 35px var(--hms-shadow, rgb(12 35 48 / 18%));
+          animation: mobile-nav-in .16s ease-out both;
+        }
+
+        .mobile-nav-panel a {
+          display: flex;
+          min-height: 42px;
+          align-items: center;
+          justify-content: space-between;
+          gap: 8px;
+          padding: 0 12px;
+          border-radius: 8px;
+          color: var(--hms-text, #183247);
+          font-size: 13px;
+          font-weight: 650;
+        }
+
+        .mobile-nav-panel a:hover,
+        .mobile-nav-panel a:focus-visible {
+          color: var(--hms-primary, #14777b);
+          background: var(--hms-raised, #f1f5f9);
+          outline: none;
+        }
+
+        .mobile-nav-panel .mobile-nav-demo {
+          justify-content: center;
+          margin-top: 4px;
+          color: var(--hms-on-primary, #fff);
+          background: var(--hms-primary, #14777b);
+        }
+
+        .mobile-nav-panel .mobile-nav-demo:hover,
+        .mobile-nav-panel .mobile-nav-demo:focus-visible {
+          color: var(--hms-on-primary, #fff);
+          background: var(--hms-primary-hover, #105f63);
+        }
+
+        @keyframes mobile-nav-in {
+          from { opacity: 0; transform: translateY(-5px); }
+          to { opacity: 1; transform: translateY(0); }
         }
 
         .hero {
@@ -1046,6 +1113,10 @@ export default function Home() {
           .footer-inner { align-items: flex-start; flex-direction: column; }
         }
 
+        @media(min-width:761px) {
+          .mobile-nav-panel { display: none; }
+        }
+
         @media(max-width:430px) {
           .feature-grid { grid-template-columns: 1fr; }
           .feature-image-wrap { height: 185px; }
@@ -1080,9 +1151,25 @@ export default function Home() {
 
           <ThemeCustomizer />
 
-          <button className="mobile-menu" aria-label="Menu">
-            <Menu size={23} />
+          <button
+            className="mobile-menu"
+            type="button"
+            aria-label={mobileMenuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={mobileMenuOpen}
+            aria-controls="hms-mobile-navigation"
+            onClick={() => setMobileMenuOpen((open) => !open)}
+          >
+            {mobileMenuOpen ? <X size={23} /> : <Menu size={23} />}
           </button>
+          {mobileMenuOpen && (
+            <nav className="mobile-nav-panel" id="hms-mobile-navigation" aria-label="Mobile navigation">
+              <a href="#platform" onClick={() => setMobileMenuOpen(false)}>Platform <ArrowRight size={15} /></a>
+              <a href="#features" onClick={() => setMobileMenuOpen(false)}>Features <ArrowRight size={15} /></a>
+              <a href="#workflow" onClick={() => setMobileMenuOpen(false)}>How it works <ArrowRight size={15} /></a>
+              <a href="#security" onClick={() => setMobileMenuOpen(false)}>Security <ArrowRight size={15} /></a>
+              <a className="mobile-nav-demo" href="#demo" onClick={() => setMobileMenuOpen(false)}>Request a demo <ArrowUpRight size={15} /></a>
+            </nav>
+          )}
         </div>
       </header>
 
