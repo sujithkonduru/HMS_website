@@ -1542,9 +1542,10 @@ html[data-hms-theme] :is(dialog, [role="dialog"], .modal, .dropdown-menu, [role=
 
 .hms-back-to-top {
   position: fixed;
-  z-index: 998;
-  bottom: 22px;
-  left: 22px;
+  z-index: 99999;
+  left: auto;
+  right: 22px;
+  bottom: 160px;
   display: grid;
   width: 48px;
   height: 48px;
@@ -1576,8 +1577,9 @@ html[data-hms-theme] :is(dialog, [role="dialog"], .modal, .dropdown-menu, [role=
 
 @media (max-width: 560px) {
   .hms-back-to-top {
-    bottom: 14px;
-    left: 14px;
+    left: auto;
+    right: 14px;
+    bottom: 76px;
     width: 46px;
     height: 46px;
   }
